@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Watchill</title>
+    <link rel="stylesheet" href="./sidepanel.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Watchill</h1>
+      <p class="sub">eBay Watch Listing Helper</p>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab-btn active" data-page="home">ホーム</button>
+      <button class="tab-btn" data-page="drafts">下書き</button>
+      <button class="tab-btn" data-page="templates">テンプレ</button>
+    </nav>
+
+    <section id="status" class="status">準備完了</section>
+
+    <main id="page-root" class="page-root"></main>
+
+    <script type="module" src="./sidepanel.js"></script>
+  </body>
+</html>
